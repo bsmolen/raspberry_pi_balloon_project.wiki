@@ -1,13 +1,25 @@
 This project focuses around the future launch of a picture taking device to higher levels of the atmosphere (~100,000 ft). This picture taking device will consist of:
+
+
 - one Raspberry Pi 2 Model B with camera
+
 - an insulating element (temperatures are expected to dip below -50 degrees Fahrenheit)
+
 - a balloon to propel the device to its maximum height
+
 - a parachute to safely land the device
+
 - an air-to-ground (possibly two-way) communications system to allow for location of the device
 
+
 In order to successfully launch this device, a number of tasks must be completed:
+
 - a solution for surviving the low temperatures must be found
+
 - a way to locate the landed device must be devised
+
 - the predicted maximum height and predicted horizontal distance from launch must be found
+
 - clearance must be granted from the FAA and a NOTAM filed (if the device weighs more than 3 kg)
+
 - a communications system must be decided upon
